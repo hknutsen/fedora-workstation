@@ -1,0 +1,3 @@
+dependencies:
+  - role: common # Configure DNF
+  - role: dconf # Configure dconf profile

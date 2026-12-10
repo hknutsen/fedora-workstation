@@ -1,0 +1,2 @@
+dependencies:
+  - role: dconf # Configure dconf profile
