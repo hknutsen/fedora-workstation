@@ -6,7 +6,7 @@ Ansible playbook for automating setup of my Fedora Workstation.
 
 - Enable third-party repositories (Google Chrome, RPM Fusion, Flathub, etc.).
 - Install multimedia libraries (FFmpeg, patented multimedia codecs, VLC, etc.).
-- Install development tools (Visual Studio Code, language package managers, Podman, etc.).
+- Install development tools (Git, language package managers, Podman, etc.).
 - Enable automatic updates in GNOME Software.
 - Configure weekly backups to an external drive using Déjà Dup.
 

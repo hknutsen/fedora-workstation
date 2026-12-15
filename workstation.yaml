@@ -7,7 +7,6 @@
     - rpmfusion
     - flatpak
     - development_tools
-    - vscode
     - dconf
     - gnome
     - deja_dup
